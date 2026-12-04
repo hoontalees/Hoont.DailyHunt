@@ -1,0 +1,6 @@
+[Module]
+Name=Hoont.DailyHunt
+Version=1
+Files=Hoont.DailyHunt.Core.lua,Hoont.DailyHunt.Host.lua,Hoont.DailyHunt.Data.lua,Hoont.DailyHunt.lua,Hoont.DailyHunt.Api.lua
+Dependencies=minionlib,FFXIVMINION
+Enabled=1
